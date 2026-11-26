@@ -7,7 +7,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from extraer_wrl import Extractor, bbox
 
 SRC = Path(r"D:\Mis Documentos\UniversalData\3D")
-OUT = Path(r"C:\Mis Documentos\_superacion\Codex\SaludCamino\pruebas")
+OUT = Path(r"C:\Mis Documentos\_superacion\Codex\AutoSalud\pruebas")
 OUT.mkdir(parents=True, exist_ok=True)
 
 LABELS = {
