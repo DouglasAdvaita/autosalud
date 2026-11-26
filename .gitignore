@@ -1,4 +1,5 @@
 *.bak*
+_basura/
 __pycache__/
 *.py[cod]
 pruebas/
