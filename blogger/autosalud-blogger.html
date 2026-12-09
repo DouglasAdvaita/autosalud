@@ -1,4 +1,4 @@
-<style>
+﻿<style>
   @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Lora:ital,wght@0,400;0,600;1,400&family=Nunito:wght@400;600;700&display=swap');
 
   .salud-post { font-family: 'Lora', Georgia, serif; color: #3b2f4a; line-height: 1.75; font-size: 1.05rem; max-width: 740px; margin: 0 auto; padding: 0 16px; }
@@ -36,16 +36,17 @@
 <div class="salud-post">
 
   <h1>AutoSalud</h1>
-  <p class="subtitulo">El cuerpo como mapa de las emociones.<br />Cuerpo 3D, diccionario emocional y los libros de referencia, para explorar en línea o en tu computadora.</p>
+  <p class="subtitulo">El cuerpo como mapa de las emociones.<br />Cuerpo 3D, diccionario emocional y los libros de referencia, para explorar en línea, en tu computadora o en tu celular.</p>
 
   <div class="centro">
-    <a class="boton" href="https://autosalud.onrender.com/" rel="noopener" target="_blank">Probar en línea</a>
+    <a class="boton" href="https://raw.githubusercontent.com/DouglasAdvaita/autosalud/main/descargas/AutoSalud.apk">📱 Descargar la app (Android)</a>
+    <a class="boton boton-sec" href="https://autosalud.onrender.com/" rel="noopener" target="_blank">Probar en línea</a>
     <a class="boton boton-sec" href="https://github.com/DouglasAdvaita/autosalud/archive/refs/heads/main.zip" rel="noopener" target="_blank">⬇ Descargar (ZIP)</a>
     <a class="boton boton-sec" href="https://github.com/DouglasAdvaita/autosalud" rel="noopener" target="_blank">Ver el repositorio</a>
   </div>
 
   <div class="destacado">
-    <b>Disponible en línea y en tu computadora.</b> En <a href="https://autosalud.onrender.com/" rel="noopener" target="_blank">autosalud.onrender.com</a> podés usar el cuerpo 3D, el diccionario y los libros sin instalar nada. El chat que consulta los libros con NotebookLM funciona solo en la versión local, porque necesita la sesión de Google abierta en tu PC.
+    <b>Disponible en línea, en tu computadora y en tu celular.</b> En <a href="https://autosalud.onrender.com/" rel="noopener" target="_blank">autosalud.onrender.com</a> podés usar el cuerpo 3D, el diccionario y los libros sin instalar nada. En el celular se instala como app de Android y después funciona sin internet. La consulta a NotebookLM usa el chat local en la computadora, porque necesita la sesión de Google abierta en tu PC; en el celular, la app abre el cuaderno en tu NotebookLM.
   </div>
 
   <h2>Qué es AutoSalud</h2>
@@ -57,7 +58,7 @@
     <div class="tarjeta"><strong>Cuerpo 3D</strong>Huesos y órganos que giran, se acercan y se opacan. Un clic en una parte abre su lectura.</div>
     <div class="tarjeta"><strong>Diccionario</strong>1.070 entradas y 49 zonas del cuerpo agrupadas, con buscador.</div>
     <div class="tarjeta"><strong>Dos libros</strong><i>La enfermedad como camino</i> y <i>La biología de la creencia</i>, capítulo por capítulo.</div>
-    <div class="tarjeta"><strong>Chat con los libros</strong>Solo en la versión local: preguntas al cuaderno de NotebookLM, con los pasajes citados.</div>
+    <div class="tarjeta"><strong>Chat con los libros</strong>En la computadora, chat con el cuaderno de NotebookLM y pasajes citados. En el celular, abre el cuaderno en tu NotebookLM.</div>
   </div>
 
   <img class="captura" alt="Pantalla inicial de AutoSalud: cuerpo 3D a la izquierda, lista de afecciones al centro y el panel El cuerpo como mapa a la derecha" src="https://files.catbox.moe/ki3yly.png" />
@@ -94,27 +95,43 @@
   <img class="captura" alt="Lector de La enfermedad como camino con el índice de capítulos a la izquierda y el capítulo Corazón y circulación a la derecha" src="https://files.catbox.moe/pd4swq.png" />
   <p class="pie">El lector de los libros: índice a la izquierda, capítulo completo a la derecha.</p>
 
-  <h2>Preguntale a los libros (versión local)</h2>
+  <h2>La app para Android</h2>
+  <p>
+    En el celular, AutoSalud se instala como una app normal y pesa menos de dos megas. El cuerpo 3D, el diccionario y los libros viajan dentro de la instalación, así que después funciona sin internet. La pestaña <strong>Consultar libros</strong> abre el cuaderno de NotebookLM en tu teléfono, con tu cuenta de Google.
+  </p>
+  <ol class="pasos">
+    <li>Tocá <b>Descargar la app (Android)</b> desde este mismo teléfono. El archivo se llama <i>AutoSalud.apk</i>.</li>
+    <li>Abrilo desde la notificación o la carpeta de descargas. Si Android avisa que no permite instalar apps de esta fuente, elegí <b>Configuración</b> y habilitá la instalación para el navegador; es el aviso habitual de cualquier app que no viene de Google Play.</li>
+    <li>Al terminar, abrí <b>AutoSalud</b> desde el escritorio del teléfono.</li>
+  </ol>
+  <p class="nota">La app no pide permisos. En la vista de celular se usa el buscador y el diccionario a pantalla completa; el cuerpo 3D queda para la pantalla grande.</p>
+
+  <h2>Preguntale a los libros</h2>
   <p>
     En la versión que corre en tu computadora, la cuarta pestaña es un chat. Las preguntas van al cuaderno <strong>“Salud - enfermedad y creencias”</strong> de NotebookLM, que reúne las dos obras y el diccionario, y la respuesta llega citando los pasajes que usó.
   </p>
   <p>
     Se puede preguntar por un síntoma, un órgano, una emoción o una idea. Hay preguntas de ejemplo para empezar: qué dice sobre el hígado, cómo se relacionan las emociones y la enfermedad, qué es la sombra, qué plantea Lipton sobre las creencias. El botón <strong>Nueva pregunta</strong> empieza una conversación limpia y deja la anterior a la vista.
   </p>
+  <p>
+    En la <strong>app del celular</strong>, esa pestaña abre el cuaderno en la app de NotebookLM si la tenés instalada, o en el navegador si no, con tu sesión de Google ya abierta.
+  </p>
 
   <div class="destacado">
-    <b>El chat integrado funciona solo en la versión local.</b> La versión en línea de <a href="https://autosalud.onrender.com/" rel="noopener" target="_blank">autosalud.onrender.com</a> muestra el cuerpo 3D, el diccionario y los libros, pero no incluye ese chat, porque depende de la sesión de NotebookLM abierta en tu PC. Si querés consultar los libros en línea, podés abrir el <a href="https://notebook.google.com/notebook/582dd138-4238-461e-9e1f-262665967ac8" rel="noopener" target="_blank">cuaderno público de AutoSalud en NotebookLM</a> y hacer preguntas con tu cuenta de Google.
+    <b>El chat integrado es solo de la computadora.</b> La versión en línea de <a href="https://autosalud.onrender.com/" rel="noopener" target="_blank">autosalud.onrender.com</a> muestra el cuerpo 3D, el diccionario y los libros, pero no incluye ese chat, porque depende de la sesión de NotebookLM abierta en tu PC. En el celular, la app abre el <a href="https://notebook.google.com/notebook/582dd138-4238-461e-9e1f-262665967ac8" rel="noopener" target="_blank">cuaderno público de AutoSalud en NotebookLM</a> y ahí podés preguntar lo mismo con tu cuenta de Google.
   </div>
 
   <h2>Cómo instalarlo</h2>
 
-  <p><strong>Sin chat, en dos pasos.</strong> No hace falta instalar nada más:</p>
+  <p><strong>En el celular (Android).</strong> Descargá el APK desde el botón de arriba y abrilo. Queda instalada como cualquier app, con el diccionario y los libros sin internet.</p>
+
+  <p><strong>En la computadora, sin chat, en dos pasos.</strong> No hace falta instalar nada más:</p>
   <ol class="pasos">
     <li>Descargá el ZIP del repositorio y descomprimilo. Queda una carpeta <i>autosalud-main</i>.</li>
     <li>Abrí <b>INICIAR_OFFLINE.cmd</b>. Se abre la app con el cuerpo 3D y el diccionario.</li>
   </ol>
 
-  <p><strong>Con chat.</strong> Hace falta Python 3.10 o superior y el instalador hace el resto solo:</p>
+  <p><strong>En la computadora, con chat.</strong> Hace falta Python 3.10 o superior y el instalador hace el resto solo:</p>
   <ol class="pasos">
     <li>Ejecutá <b>INSTALAR_CONSULTA_IA.cmd</b>. Busca Python, instala el cliente de NotebookLM y abre el navegador para iniciar sesión con la cuenta de Google.</li>
     <li>Abrí <b>INICIAR.cmd</b>. Levanta el servidor local y abre la app con las cuatro pestañas.</li>
@@ -134,11 +151,12 @@
   </div>
 
   <div class="centro" style="margin-top: 2.2em;">
-    <a class="boton" href="https://github.com/DouglasAdvaita/autosalud/archive/refs/heads/main.zip" rel="noopener" target="_blank">⬇ Descargar AutoSalud (ZIP)</a>
+    <a class="boton" href="https://raw.githubusercontent.com/DouglasAdvaita/autosalud/main/descargas/AutoSalud.apk">📱 Descargar la app (Android)</a>
+    <a class="boton boton-sec" href="https://github.com/DouglasAdvaita/autosalud/archive/refs/heads/main.zip" rel="noopener" target="_blank">⬇ Descargar para PC (ZIP)</a>
   </div>
 
   <div class="firma">
-    <p>Universaldata · AutoSalud · cuerpo y emoción</p>
+    <p>Universaldata · AutoSalud · cuerpo y emoción · app Android 1.1</p>
     <p class="nota">Repositorio: github.com/DouglasAdvaita/autosalud</p>
   </div>
 
