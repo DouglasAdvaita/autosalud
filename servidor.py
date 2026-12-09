@@ -15,6 +15,8 @@ PY = sys.executable
 PUERTO = int(os.environ.get("PORT") or 8767)
 HOST = os.environ.get("HOST") or "127.0.0.1"
 NUBE = os.environ.get("AUTOSALUD_NUBE") == "1"
+APK = BASE / "descargas" / "AutoSalud.apk"
+RUTAS_APK = ("/descargar-apk", "/AutoSalud.apk", "/descargas/AutoSalud.apk")
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
@@ -159,8 +161,31 @@ class Handler(SimpleHTTPRequestHandler):
         self.send_header("Access-Control-Allow-Headers", "Content-Type")
         self.end_headers()
 
+    def do_HEAD(self):
+        if self.path.split("?")[0] in RUTAS_APK:
+            self._apk(con_cuerpo=False)
+            return
+        super().do_HEAD()
+
+    def _apk(self, con_cuerpo=True):
+        if not APK.exists():
+            self._json(404, {"ok": False, "error": "El APK todav\u00eda no est\u00e1 publicado."})
+            return
+        datos = APK.read_bytes()
+        self.send_response(200)
+        self.send_header("Content-Type", "application/vnd.android.package-archive")
+        self.send_header("Content-Length", str(len(datos)))
+        self.send_header("Content-Disposition", 'attachment; filename="AutoSalud.apk"')
+        self.end_headers()
+        if con_cuerpo:
+            self.wfile.write(datos)
+
     def do_GET(self):
-        if self.path.split("?")[0] == "/api/estado":
+        ruta = self.path.split("?")[0]
+        if ruta in RUTAS_APK:
+            self._apk()
+            return
+        if ruta == "/api/estado":
             self._json(200, {
                 "ok": True,
                 "cuaderno": CFG.get("titulo", "Salud - enfermedad y creencias"),
