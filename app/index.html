@@ -656,8 +656,7 @@
     marcarLista(a.id);
     dibujar();
     let html = `<div class="miga">${esc(a.organo)} · Diccionario</div>
-      <h2>${esc(a.titulo)}</h2>
-      <div class="sub">${a.alias ? "Entrada derivada" : "Entrada del diccionario"}</div>`;
+      <h2>${esc(a.titulo)}</h2>`;
     html += bloque("Significado emocional", a.texto, "emocional");
     html += bloque("Descripción física", a.fisico);
     html += bloque("Claves emocionales", a.emocional);
@@ -706,6 +705,11 @@
     estado.resaltado = org;
     actualizarZona();
     dibujar();
+    if (esMovil()) {
+      panel.innerHTML = "";
+      panel.classList.remove("abierto");
+      return;
+    }
     if (!arts.length) {
       panel.innerHTML = `<div class="intro"><div class="miga">${esc(org)}</div>
         <h2>${esc(cap(org.toLowerCase()))}</h2>
@@ -887,7 +891,6 @@
     }
     $("#q").value = "";
     verOrgano(zonaEl.value);
-    if (esMovil()) panel.classList.add("abierto");
     renderLista();
   });
   $("#limpiar").addEventListener("click", () => {
@@ -1249,5 +1252,6 @@
   }
 })();
 </script>
+<script src="voz.js"></script>
 </body>
 </html>

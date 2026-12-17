@@ -1,8 +1,9 @@
 /* Service Worker de AutoSalud: guarda la app y los datos en el teléfono. */
-const CACHE = "autosalud-v1";
+const CACHE = "autosalud-v2";
 const CORE = [
   "./",
   "index.html",
+  "voz.js",
   "datos/modelo.js",
   "datos/diccionario.js",
   "datos/libros.js"
