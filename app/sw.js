@@ -1,5 +1,5 @@
 /* Service Worker de AutoSalud: guarda la app y los datos en el teléfono. */
-const CACHE = "autosalud-v4";
+const CACHE = "autosalud-v5";
 const CORE = [
   "./",
   "index.html",
